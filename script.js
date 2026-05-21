@@ -48,6 +48,7 @@ const translations = {
     'status.in_progress': 'In Progress',
     'status.published': 'Published',
     'status.in_development': 'In Development',
+    'status.clinical_eval': 'Clinical Evaluation',
 
     'p1.title': 'Natural Language Analytics Agent',
     'p1.problem': "Marketing, content, and product teams needed data from a warehouse with 90+ column tables — but none of them knew SQL. They'd wait days for an analyst to run a query.",
@@ -88,6 +89,7 @@ const translations = {
     'link.github': 'View on GitHub →',
     'link.gp': 'Google Play →',
     'link.gh': 'GitHub →',
+    'link.live_demo': 'Try the live agent →',
 
     'approach.title': 'Reinventing Product Management',
     'approach.sub': 'What if a PM could go from idea to working demo in hours, not sprints?',
@@ -103,9 +105,12 @@ const translations = {
 
     'personal.title': 'Side Projects',
     'personal.sub': 'Things I build because I want them to exist.',
+    'personal.cdss.title': 'Diabetes CDSS Agent',
+    'personal.cdss.lede': 'A clinical decision support agent for diabetes care, currently being evaluated by physicians at government medical colleges and hospitals in India — with a formal medical study underway.',
+    'personal.cdss.body': 'A conversational CDSS (Clinical Decision Support System) that helps clinicians reason through diabetes cases — diagnosis pathways, medication decisions, and lifestyle guidance — grounded in established guidelines. Designed for the Indian public-health context: limited-time consultations, mixed literacy among patients, and the realities of generic-drug availability. Doctors are now using it in real clinic flows as part of a pre-study evaluation phase.',
     'personal.neew.body': 'A privacy-first Android TV browser built on GeckoView and published on Google Play. No tracking, no telemetry, built-in uBlock Origin, smart User-Agent for PiP, and a full Leanback experience with DPAD cursor navigation. 43 releases shipped.',
     'personal.dsa.title': 'Domain-Specific AI Agents',
-    'personal.dsa.body': 'Built 3 conversational agents for specialized domains — including a diabetes research assistant and business-specific chat agents. Explored different retrieval strategies: one using BM25 keyword search, another using RAG-based vector retrieval. Implemented a 3-layer memory management system (working memory, episodic memory, semantic memory) to ensure accurate responses with minimal token usage.',
+    'personal.dsa.body': 'Built additional conversational agents for specialized business domains. Explored different retrieval strategies — BM25 keyword search in one, RAG-based vector retrieval in another — and implemented a 3-layer memory system (working, episodic, semantic) to keep responses accurate while keeping token usage tight.',
 
     'footer.tagline': 'Product Leader · AI Builder',
     'footer.gh_work': 'GitHub (work)',
@@ -143,6 +148,7 @@ const translations = {
     'status.in_progress': '进行中',
     'status.published': '已发布',
     'status.in_development': '开发中',
+    'status.clinical_eval': '临床评估中',
 
     'p1.title': '自然语言数据分析 Agent',
     'p1.problem': '市场、内容、产品团队都要从一个表里有 90+ 列的数据仓库取数 —— 但没人会写 SQL。他们往往要等数据分析师好几天才能跑出一条查询。',
@@ -183,6 +189,7 @@ const translations = {
     'link.github': '在 GitHub 查看 →',
     'link.gp': 'Google Play →',
     'link.gh': 'GitHub →',
+    'link.live_demo': '体验在线 Agent →',
 
     'approach.title': '重新定义产品经理',
     'approach.sub': '如果一位 PM 能在几小时之内,把一个想法变成可运行的 demo,而不是排进下一个迭代,会怎么样?',
@@ -198,9 +205,12 @@ const translations = {
 
     'personal.title': '业余项目',
     'personal.sub': '只是因为我希望它存在,所以就把它做出来了。',
+    'personal.cdss.title': '糖尿病 CDSS 临床决策辅助 Agent',
+    'personal.cdss.lede': '一款面向糖尿病诊疗的临床决策辅助(CDSS)Agent,目前正由印度政府医学院与公立医院的临床医生进行评估,并已在筹备一项正式的医学研究。',
+    'personal.cdss.body': '一套对话式的临床决策辅助系统(CDSS),帮助临床医生梳理糖尿病病例 —— 涵盖诊断路径、用药选择和生活方式指导,推理过程基于权威诊疗指南。专门为印度公共卫生场景而设计:门诊时间紧张、患者文化水平差异较大、还要兼顾基层仿制药的可获得性。目前已有医生在真实门诊流程中使用,作为正式研究启动前的评估阶段。',
     'personal.neew.body': '一款基于 GeckoView、隐私优先的 Android TV 浏览器,已发布到 Google Play。无追踪、无遥测,内置 uBlock Origin,为 PiP 场景做了智能 User-Agent 处理,完整的 Leanback 体验加上 DPAD 光标导航。已发布 43 个版本。',
     'personal.dsa.title': '垂直领域 AI Agent',
-    'personal.dsa.body': '为不同领域做了 3 个对话式 Agent —— 包括一个糖尿病科研助手,以及一组面向具体业务的对话 Agent。期间尝试了不同的检索策略:一种走 BM25 关键词检索,另一种走基于 RAG 的向量检索。还实现了一套三层记忆管理(工作记忆、情景记忆、语义记忆),在尽量少的 token 消耗下保证回答的准确度。',
+    'personal.dsa.body': '为不同业务领域做了若干对话式 Agent。期间尝试了不同的检索策略 —— 一种走 BM25 关键词检索,另一种走基于 RAG 的向量检索;还实现了一套三层记忆体系(工作记忆、情景记忆、语义记忆),在尽量少的 token 消耗下保证回答的准确度。',
 
     'footer.tagline': '产品负责人 · AI 构建者',
     'footer.gh_work': 'GitHub(工作)',

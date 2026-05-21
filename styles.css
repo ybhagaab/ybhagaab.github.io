@@ -199,6 +199,7 @@ nav {
 .project-status.live { background: var(--green-soft); color: var(--green); }
 .project-status.shipped { background: var(--accent-soft); color: var(--accent); }
 .project-status.building { background: var(--amber-soft); color: var(--amber); }
+.project-status.study { background: #fce7f3; color: #9d174d; }
 
 .project-year {
   font-size: 13px; color: var(--ink-muted); font-weight: 500;
@@ -311,6 +312,31 @@ nav {
 }
 
 .personal-card:hover { border-color: var(--ink-muted); }
+
+/* Featured personal card — visually elevated for flagship work */
+.personal-card.featured {
+  grid-column: 1 / -1;
+  border: 1px solid #f9a8d4;
+  background: linear-gradient(180deg, #fff 0%, #fff8fb 100%);
+  border-left: 4px solid #be185d;
+  position: relative;
+  padding: 36px 32px;
+}
+
+.personal-card.featured:hover { border-color: #be185d; }
+
+.featured-meta {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 14px;
+}
+
+.featured-lede {
+  font-size: 16px;
+  color: var(--ink);
+  font-weight: 500;
+  line-height: 1.65;
+  margin-bottom: 14px !important;
+}
 
 .personal-card h3 {
   font-size: 17px; font-weight: 700; margin-bottom: 10px;
