@@ -199,7 +199,7 @@ nav {
 .project-status.live { background: var(--green-soft); color: var(--green); }
 .project-status.shipped { background: var(--accent-soft); color: var(--accent); }
 .project-status.building { background: var(--amber-soft); color: var(--amber); }
-.project-status.study { background: #fce7f3; color: #9d174d; }
+.project-status.study { background: var(--accent-soft); color: var(--accent); }
 
 .project-year {
   font-size: 13px; color: var(--ink-muted); font-weight: 500;
@@ -316,14 +316,15 @@ nav {
 /* Featured personal card — visually elevated for flagship work */
 .personal-card.featured {
   grid-column: 1 / -1;
-  border: 1px solid #f9a8d4;
-  background: linear-gradient(180deg, #fff 0%, #fff8fb 100%);
-  border-left: 4px solid #be185d;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
   position: relative;
   padding: 36px 32px;
 }
 
-.personal-card.featured:hover { border-color: #be185d; }
+.personal-card.featured:hover { border-color: var(--border); border-left-color: var(--accent); }
 
 .featured-meta {
   display: flex; align-items: center; gap: 12px;
