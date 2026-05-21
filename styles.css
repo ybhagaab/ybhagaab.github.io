@@ -18,7 +18,15 @@
   --radius: 12px;
   --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --serif: 'Playfair Display', Georgia, serif;
+  --font-cjk: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --serif-cjk: 'Playfair Display', 'Noto Serif SC', 'Songti SC', Georgia, serif;
 }
+
+/* Swap to a CJK-aware font stack only when Chinese is active.
+   Tech terms (SQL, MCP, etc.) still render in Inter via the stack's fallback. */
+body.lang-zh { font-family: var(--font-cjk); }
+body.lang-zh .hero h1,
+body.lang-zh .section-title { font-family: var(--serif-cjk); letter-spacing: -0.5px; }
 
 html { scroll-behavior: smooth; }
 
@@ -53,6 +61,25 @@ nav {
   text-decoration: none; transition: color 0.2s;
 }
 .nav-links a:hover { color: var(--ink); text-decoration: none; }
+
+/* Language toggle */
+.lang-toggle {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 4px 10px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.3px;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+  line-height: 1;
+}
+.lang-toggle:hover { border-color: var(--ink-muted); color: var(--ink-light); }
+.lang-toggle .lang-opt { padding: 0 2px; transition: color 0.2s; }
+.lang-toggle .lang-opt.active { color: var(--ink); }
+.lang-toggle .lang-sep { color: var(--border); }
 
 /* === Hero === */
 .hero {

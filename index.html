@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AB Bhagat — Builder</title>
+  <title data-i18n="page.title">AB Bhagat — Builder</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,30 +15,35 @@
   <nav>
     <span class="nav-name">AB Bhagat</span>
     <div class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#approach">Approach</a>
-      <a href="#personal">Side Projects</a>
-      <a href="https://github.com/ybhagaab" target="_blank" rel="noopener">GitHub</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#approach" data-i18n="nav.approach">Approach</a>
+      <a href="#personal" data-i18n="nav.personal">Side Projects</a>
+      <a href="https://github.com/ybhagaab" target="_blank" rel="noopener" data-i18n="nav.github">GitHub</a>
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language" data-i18n-aria="toggle.aria">
+        <span class="lang-opt" data-lang="en">EN</span>
+        <span class="lang-sep">·</span>
+        <span class="lang-opt" data-lang="zh">中</span>
+      </button>
     </div>
   </nav>
 
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-label">Product Leader · AI Builder</div>
-    <h1>I find the friction.<br>Then I build the tool<br>that <em>removes</em> it.</h1>
-    <p class="hero-sub">Seven AI products shipped in 12 months — from natural language analytics to voice-cloning dubbing pipelines. Each one started with a real problem I watched people struggle with, and ended with working software they use every day.</p>
+    <div class="hero-label" data-i18n="hero.label">Product Leader · AI Builder</div>
+    <h1 data-i18n-html="hero.title">I find the friction.<br>Then I build the tool<br>that <em>removes</em> it.</h1>
+    <p class="hero-sub" data-i18n="hero.sub">Seven AI products shipped in 12 months — from natural language analytics to voice-cloning dubbing pipelines. Each one started with a real problem I watched people struggle with, and ended with working software they use every day.</p>
     <div class="hero-stats">
       <div class="stat">
         <span class="stat-num">7</span>
-        <span class="stat-label">Products shipped</span>
+        <span class="stat-label" data-i18n="hero.stat1">Products shipped</span>
       </div>
       <div class="stat">
         <span class="stat-num">12+</span>
-        <span class="stat-label">AI models used</span>
+        <span class="stat-label" data-i18n="hero.stat2">AI models used</span>
       </div>
       <div class="stat">
         <span class="stat-num">200+</span>
-        <span class="stat-label">Users enabled</span>
+        <span class="stat-label" data-i18n="hero.stat3">Users enabled</span>
       </div>
     </div>
   </section>
@@ -47,43 +52,43 @@
   <section class="philosophy">
     <div class="phil-item">
       <span class="phil-num">01</span>
-      <h3>See the problem clearly</h3>
-      <p>Spend time with the people who feel the pain. Understand what they actually do, not what the dashboard says they do.</p>
+      <h3 data-i18n="phil.01.title">See the problem clearly</h3>
+      <p data-i18n="phil.01.body">Spend time with the people who feel the pain. Understand what they actually do, not what the dashboard says they do.</p>
     </div>
     <div class="phil-item">
       <span class="phil-num">02</span>
-      <h3>Build the smallest thing that works</h3>
-      <p>Ship a working tool, not a deck. If the first version takes more than two weeks, the scope is wrong.</p>
+      <h3 data-i18n="phil.02.title">Build the smallest thing that works</h3>
+      <p data-i18n="phil.02.body">Ship a working tool, not a deck. If the first version takes more than two weeks, the scope is wrong.</p>
     </div>
     <div class="phil-item">
       <span class="phil-num">03</span>
-      <h3>Let usage tell you what's next</h3>
-      <p>Watch how people actually use it. The second version should fix what the first version revealed.</p>
+      <h3 data-i18n="phil.03.title">Let usage tell you what's next</h3>
+      <p data-i18n="phil.03.body">Watch how people actually use it. The second version should fix what the first version revealed.</p>
     </div>
   </section>
 
   <!-- Work -->
   <section class="work" id="work">
-    <h2 class="section-title">Work</h2>
-    <p class="section-sub">AI tools built at Amazon for real teams with real problems.</p>
+    <h2 class="section-title" data-i18n="work.title">Work</h2>
+    <p class="section-sub" data-i18n="work.sub">AI tools built at Amazon for real teams with real problems.</p>
 
     <!-- Project 1: Analytics Agent -->
     <article class="project">
       <div class="project-meta">
-        <span class="project-status live">Live</span>
+        <span class="project-status live" data-i18n="status.live">Live</span>
         <span class="project-year">2025–26</span>
       </div>
-      <h3 class="project-title">Natural Language Analytics Agent</h3>
-      <p class="project-problem">Marketing, content, and product teams needed data from a warehouse with 90+ column tables — but none of them knew SQL. They'd wait days for an analyst to run a query.</p>
-      <p class="project-solution">Built a chat agent that understands the full data schema — tables, columns, metrics, query patterns. Teams describe what they need in plain English, and the agent writes optimized SQL, executes it against the data warehouse, and returns formatted results. It can email the analysis, save it, or download it — all from the chat.</p>
+      <h3 class="project-title" data-i18n="p1.title">Natural Language Analytics Agent</h3>
+      <p class="project-problem" data-i18n="p1.problem">Marketing, content, and product teams needed data from a warehouse with 90+ column tables — but none of them knew SQL. They'd wait days for an analyst to run a query.</p>
+      <p class="project-solution" data-i18n="p1.solution">Built a chat agent that understands the full data schema — tables, columns, metrics, query patterns. Teams describe what they need in plain English, and the agent writes optimized SQL, executes it against the data warehouse, and returns formatted results. It can email the analysis, save it, or download it — all from the chat.</p>
       <div class="project-outcome">
         <div class="outcome-item">
           <span class="outcome-num">200+</span>
-          <span class="outcome-label">non-technical users enabled</span>
+          <span class="outcome-label" data-i18n="p1.out1">non-technical users enabled</span>
         </div>
         <div class="outcome-item">
-          <span class="outcome-num">Days → Seconds</span>
-          <span class="outcome-label">time to insight</span>
+          <span class="outcome-num" data-i18n="p1.out2num">Days → Seconds</span>
+          <span class="outcome-label" data-i18n="p1.out2">time to insight</span>
         </div>
       </div>
       <div class="project-stack">
@@ -94,62 +99,62 @@
     <!-- Project 2: Audience Simulation Engine -->
     <article class="project">
       <div class="project-meta">
-        <span class="project-status building">In Progress</span>
+        <span class="project-status building" data-i18n="status.in_progress">In Progress</span>
         <span class="project-year">2026</span>
       </div>
-      <h3 class="project-title">Audience Simulation Engine</h3>
-      <p class="project-problem">Content acquisition teams buy shows based on gut feel and post-launch analysis. By the time you know a show underperformed with its target audience, the money is already spent.</p>
-      <p class="project-solution">Built a system that constructs data-backed synthetic personas from streaming behavioral data — merging viewing patterns, demographics, and consumer interest signals. K-Means clustering across 5 behavioral dimensions produces validated personas with content identity profiles and commercial value scores. The engine evaluates who a show is for before it's bought.</p>
+      <h3 class="project-title" data-i18n="p2.title">Audience Simulation Engine</h3>
+      <p class="project-problem" data-i18n="p2.problem">Content acquisition teams buy shows based on gut feel and post-launch analysis. By the time you know a show underperformed with its target audience, the money is already spent.</p>
+      <p class="project-solution" data-i18n="p2.solution">Built a system that constructs data-backed synthetic personas from streaming behavioral data — merging viewing patterns, demographics, and consumer interest signals. K-Means clustering across 5 behavioral dimensions produces validated personas with content identity profiles and commercial value scores. The engine evaluates who a show is for before it's bought.</p>
       <div class="project-outcome">
         <div class="outcome-item">
           <span class="outcome-num">5</span>
-          <span class="outcome-label">behavioral dimensions clustered</span>
+          <span class="outcome-label" data-i18n="p2.out1">behavioral dimensions clustered</span>
         </div>
         <div class="outcome-item">
-          <span class="outcome-num">Pre-launch</span>
-          <span class="outcome-label">audience-fit prediction</span>
+          <span class="outcome-num" data-i18n="p2.out2num">Pre-launch</span>
+          <span class="outcome-label" data-i18n="p2.out2">audience-fit prediction</span>
         </div>
       </div>
       <div class="project-stack">
         <span>Python</span><span>scikit-learn</span><span>Redshift</span><span>K-Means</span><span>Hierarchical Clustering</span>
       </div>
-      <a href="https://github.com/ybhagaab/Audience-Simulation-Engine" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+      <a href="https://github.com/ybhagaab/Audience-Simulation-Engine" target="_blank" rel="noopener" class="project-link" data-i18n="link.github">View on GitHub →</a>
     </article>
 
     <!-- Project 3: BotBoy -->
     <article class="project">
       <div class="project-meta">
-        <span class="project-status live">Live</span>
+        <span class="project-status live" data-i18n="status.live">Live</span>
         <span class="project-year">2026</span>
       </div>
-      <h3 class="project-title">BotBoy — AI Productivity Tracker</h3>
-      <p class="project-problem">Knowledge workers context-switch dozens of times a day across browser, Slack, code editors, and email. At the end of the week, they can't reconstruct what they actually worked on or where their time went.</p>
-      <p class="project-solution">Built a local AI system that silently captures activity from Chrome (via CDP), desktop apps (AppleScript), clipboard, and Slack (Socket Mode). Items are auto-classified into knowledge nodes using embeddings + LLM. The chat agent has full authority to modify its own dashboard UI — it reads the frontend code, understands context, and adapts the layout to each user's data.</p>
+      <h3 class="project-title" data-i18n="p3.title">BotBoy — Personalized AI Productivity Assistant</h3>
+      <p class="project-problem" data-i18n="p3.problem">Knowledge workers context-switch dozens of times a day across browser, Slack, code editors, and email. At the end of the week, they can't reconstruct what they actually worked on or where their time went. Generic productivity tools don't fit because everyone's work looks different.</p>
+      <p class="project-solution" data-i18n="p3.solution">Built a local AI assistant that personalizes everything to the individual user. It silently captures activity from Chrome (via CDP), desktop apps (AppleScript), clipboard, and Slack (Socket Mode), then classifies items into knowledge nodes using embeddings + LLM — tuned to each user's domain and vocabulary. The personalization goes all the way to the interface itself: the chat agent has full authority to modify its own dashboard UI, reading the frontend code, understanding context, and reshaping the layout around what each user actually cares about.</p>
       <div class="project-outcome">
         <div class="outcome-item">
           <span class="outcome-num">4</span>
-          <span class="outcome-label">capture sources (browser, apps, clipboard, Slack)</span>
+          <span class="outcome-label" data-i18n="p3.out1">capture sources personalized per user (browser, apps, clipboard, Slack)</span>
         </div>
         <div class="outcome-item">
-          <span class="outcome-num">Self-evolving</span>
-          <span class="outcome-label">agent-controlled UI</span>
+          <span class="outcome-num" data-i18n="p3.out2num">Self-evolving</span>
+          <span class="outcome-label" data-i18n="p3.out2">UI shaped by the agent for each user</span>
         </div>
       </div>
       <div class="project-stack">
         <span>TypeScript</span><span>Qwen 35B</span><span>vLLM</span><span>SQLite</span><span>Chrome CDP</span><span>ECS (4×A10G)</span>
       </div>
-      <a href="https://github.com/ybhagaab/botboy" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+      <a href="https://github.com/ybhagaab/botboy2" target="_blank" rel="noopener" class="project-link" data-i18n="link.github">View on GitHub →</a>
     </article>
 
     <!-- Project 4: SQL Client MCP Online -->
     <article class="project">
       <div class="project-meta">
-        <span class="project-status live">Live</span>
+        <span class="project-status live" data-i18n="status.live">Live</span>
         <span class="project-year">2025–26</span>
       </div>
-      <h3 class="project-title">SQL Client MCP — Cloud Infrastructure</h3>
-      <p class="project-problem">AI chat agents are great at conversation but can't access real business data. There was no secure, production-grade bridge between AI assistants and data warehouses.</p>
-      <p class="project-solution">Built an online MCP (Model Context Protocol) server on AWS Lambda that implements the full Streamable HTTP spec — session management, tool discovery, and execution. AI agents send natural language, the server executes SQL against the data warehouse, and returns formatted results. Includes OAuth2 auth, SQL injection protection, schema context presets from S3, and X-Ray tracing.</p>
+      <h3 class="project-title" data-i18n="p4.title">SQL Client MCP — Cloud Infrastructure</h3>
+      <p class="project-problem" data-i18n="p4.problem">AI chat agents are great at conversation but can't access real business data. There was no secure, production-grade bridge between AI assistants and data warehouses.</p>
+      <p class="project-solution" data-i18n="p4.solution">Built an online MCP (Model Context Protocol) server on AWS Lambda that implements the full Streamable HTTP spec — session management, tool discovery, and execution. AI agents send natural language, the server executes SQL against the data warehouse, and returns formatted results. Includes OAuth2 auth, SQL injection protection, schema context presets from S3, and X-Ray tracing.</p>
       <div class="project-stack">
         <span>AWS Lambda</span><span>API Gateway</span><span>MCP Protocol</span><span>Redshift</span><span>CDK</span><span>X-Ray</span>
       </div>
@@ -158,35 +163,35 @@
     <!-- Project 5: SQL Client MCP Local -->
     <article class="project">
       <div class="project-meta">
-        <span class="project-status shipped">Published</span>
+        <span class="project-status shipped" data-i18n="status.published">Published</span>
         <span class="project-year">2025</span>
       </div>
-      <h3 class="project-title">SQL Client MCP — Developer Tool</h3>
-      <p class="project-problem">Developers using AI coding assistants (Kiro, Claude Desktop) couldn't connect them to their team's databases. Every query required manual copy-paste between the AI and a SQL client.</p>
-      <p class="project-solution">Built a local MCP server that runs on your machine and connects AI assistants directly to PostgreSQL and Redshift. Supports 3 auth methods (direct, IAM, Secrets Manager), SSH tunnels, and team schema presets — markdown files that teach the AI your domain's tables, filters, and query patterns before it writes SQL.</p>
+      <h3 class="project-title" data-i18n="p5.title">SQL Client MCP — Developer Tool</h3>
+      <p class="project-problem" data-i18n="p5.problem">Developers using AI coding assistants (Kiro, Claude Desktop) couldn't connect them to their team's databases. Every query required manual copy-paste between the AI and a SQL client.</p>
+      <p class="project-solution" data-i18n="p5.solution">Built a local MCP server that runs on your machine and connects AI assistants directly to PostgreSQL and Redshift. Supports 3 auth methods (direct, IAM, Secrets Manager), SSH tunnels, and team schema presets — markdown files that teach the AI your domain's tables, filters, and query patterns before it writes SQL.</p>
       <div class="project-stack">
         <span>Node.js</span><span>MCP SDK</span><span>PostgreSQL</span><span>Redshift</span><span>IAM</span><span>npm</span>
       </div>
-      <a href="https://github.com/ybhagaab/sql-context-mcp" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+      <a href="https://github.com/ybhagaab/sql-context-mcp" target="_blank" rel="noopener" class="project-link" data-i18n="link.github">View on GitHub →</a>
     </article>
 
     <!-- Project 6: DubGround -->
     <article class="project">
       <div class="project-meta">
-        <span class="project-status building">In Development</span>
+        <span class="project-status building" data-i18n="status.in_development">In Development</span>
         <span class="project-year">2026</span>
       </div>
-      <h3 class="project-title">DubGround — AI Video Dubbing</h3>
-      <p class="project-problem">Dubbing a video into another language requires expensive voice actors and manual audio engineering per language. A 10-minute video can take days and thousands of dollars to dub.</p>
-      <p class="project-solution">Built an end-to-end pipeline: upload a video → detect speakers (pyannote) → transcribe (Omnilingual 7B) → contextual translation (Qwen 3.5 4B with overlapping-window batching) → clone each speaker's voice (Qwen3-TTS) → generate dubbed audio. Each speaker's vocal identity is preserved across languages. Alternative SeamlessM4T speech-to-speech path skips the pipeline entirely. TTS uses lazy-loaded models with LRU eviction on a single T4 GPU.</p>
+      <h3 class="project-title" data-i18n="p6.title">DubGround — AI Video Dubbing</h3>
+      <p class="project-problem" data-i18n="p6.problem">Dubbing a video into another language requires expensive voice actors and manual audio engineering per language. A 10-minute video can take days and thousands of dollars to dub.</p>
+      <p class="project-solution" data-i18n="p6.solution">Built an end-to-end pipeline: upload a video → detect speakers (pyannote) → transcribe (Omnilingual 7B) → contextual translation (Qwen 3.5 4B with overlapping-window batching) → clone each speaker's voice (Qwen3-TTS) → generate dubbed audio. Each speaker's vocal identity is preserved across languages. Alternative SeamlessM4T speech-to-speech path skips the pipeline entirely. TTS uses lazy-loaded models with LRU eviction on a single T4 GPU.</p>
       <div class="project-outcome">
         <div class="outcome-item">
           <span class="outcome-num">6</span>
-          <span class="outcome-label">AI models in the pipeline</span>
+          <span class="outcome-label" data-i18n="p6.out1">AI models in the pipeline</span>
         </div>
         <div class="outcome-item">
-          <span class="outcome-num">Minutes</span>
-          <span class="outcome-label">not days, per video</span>
+          <span class="outcome-num" data-i18n="p6.out2num">Minutes</span>
+          <span class="outcome-label" data-i18n="p6.out2">not days, per video</span>
         </div>
       </div>
       <div class="project-stack">
@@ -197,57 +202,57 @@
 
   <!-- PM Evolution -->
   <section class="approach" id="approach">
-    <h2 class="section-title">Reinventing Product Management</h2>
-    <p class="section-sub">What if a PM could go from idea to working demo in hours, not sprints?</p>
+    <h2 class="section-title" data-i18n="approach.title">Reinventing Product Management</h2>
+    <p class="section-sub" data-i18n="approach.sub">What if a PM could go from idea to working demo in hours, not sprints?</p>
 
     <div class="approach-grid">
       <div class="approach-card">
         <span class="approach-num">01</span>
-        <h3>Requirements from Code + Data</h3>
-        <p>Instead of writing requirements from scratch, the AI analyzes the existing codebase and real usage data to generate structured requirement documents — with acceptance criteria, edge cases, and technical constraints already filled in.</p>
+        <h3 data-i18n="approach.01.title">Requirements from Code + Data</h3>
+        <p data-i18n="approach.01.body">Instead of writing requirements from scratch, the AI analyzes the existing codebase and real usage data to generate structured requirement documents — with acceptance criteria, edge cases, and technical constraints already filled in.</p>
       </div>
       <div class="approach-card">
         <span class="approach-num">02</span>
-        <h3>Automated Design & Task Breakdown</h3>
-        <p>Requirements flow into design documents and implementation task lists. Each task is scoped, ordered by dependency, and ready for execution — no sprint planning meeting needed.</p>
+        <h3 data-i18n="approach.02.title">Automated Design & Task Breakdown</h3>
+        <p data-i18n="approach.02.body">Requirements flow into design documents and implementation task lists. Each task is scoped, ordered by dependency, and ready for execution — no sprint planning meeting needed.</p>
       </div>
       <div class="approach-card">
         <span class="approach-num">03</span>
-        <h3>Working Demo from Spec</h3>
-        <p>The AI executes each task against the actual codebase — writing production code, not prototypes. The PM reviews each step, and at the end has a working feature branch ready for engineering review.</p>
+        <h3 data-i18n="approach.03.title">Working Demo from Spec</h3>
+        <p data-i18n="approach.03.body">The AI executes each task against the actual codebase — writing production code, not prototypes. The PM reviews each step, and at the end has a working feature branch ready for engineering review.</p>
       </div>
       <div class="approach-card">
         <span class="approach-num">04</span>
-        <h3>Data Analysis on Demand</h3>
-        <p>Need to validate an assumption? The analytics agent pulls real data mid-workflow. Need a benchmark for the PRD? It queries the warehouse and fills in the numbers. Data isn't a separate step — it's embedded in the process.</p>
+        <h3 data-i18n="approach.04.title">Data Analysis on Demand</h3>
+        <p data-i18n="approach.04.body">Need to validate an assumption? The analytics agent pulls real data mid-workflow. Need a benchmark for the PRD? It queries the warehouse and fills in the numbers. Data isn't a separate step — it's embedded in the process.</p>
       </div>
     </div>
 
     <div class="approach-proof">
-      <p>Applied this workflow to ship <strong>9 feature specs</strong> for a production Android app — from account recovery flows to subscription metrics. Each spec went from requirement document to working code with tests.</p>
+      <p data-i18n-html="approach.proof">Applied this workflow to ship <strong>9 feature specs</strong> for a production Android app — from account recovery flows to subscription metrics. Each spec went from requirement document to working code with tests.</p>
     </div>
   </section>
 
   <!-- Personal Projects -->
   <section class="personal" id="personal">
-    <h2 class="section-title">Side Projects</h2>
-    <p class="section-sub">Things I build because I want them to exist.</p>
+    <h2 class="section-title" data-i18n="personal.title">Side Projects</h2>
+    <p class="section-sub" data-i18n="personal.sub">Things I build because I want them to exist.</p>
 
     <div class="personal-grid">
       <div class="personal-card">
         <h3>NeewBrowser</h3>
-        <p>A privacy-first Android TV browser built on GeckoView and published on Google Play. No tracking, no telemetry, built-in uBlock Origin, smart User-Agent for PiP, and a full Leanback experience with DPAD cursor navigation. 43 releases shipped.</p>
+        <p data-i18n="personal.neew.body">A privacy-first Android TV browser built on GeckoView and published on Google Play. No tracking, no telemetry, built-in uBlock Origin, smart User-Agent for PiP, and a full Leanback experience with DPAD cursor navigation. 43 releases shipped.</p>
         <div class="project-stack small">
           <span>Java</span><span>GeckoView</span><span>WebExtensions</span><span>Android TV</span>
         </div>
         <div class="project-link-group">
-          <a href="https://play.google.com/store/apps/details?id=com.neew.browser" target="_blank" rel="noopener" class="project-link">Google Play →</a>
-          <a href="https://github.com/indianpineappl/neewbrowser" target="_blank" rel="noopener" class="project-link">GitHub →</a>
+          <a href="https://play.google.com/store/apps/details?id=com.neew.browser" target="_blank" rel="noopener" class="project-link" data-i18n="link.gp">Google Play →</a>
+          <a href="https://github.com/indianpineappl/neewbrowser" target="_blank" rel="noopener" class="project-link" data-i18n="link.gh">GitHub →</a>
         </div>
       </div>
       <div class="personal-card">
-        <h3>Domain-Specific AI Agents</h3>
-        <p>Built 3 conversational agents for specialized domains — including a diabetes research assistant and business-specific chat agents. Explored different retrieval strategies: one using BM25 keyword search, another using RAG-based vector retrieval. Implemented a 3-layer memory management system (working memory, episodic memory, semantic memory) to ensure accurate responses with minimal token usage.</p>
+        <h3 data-i18n="personal.dsa.title">Domain-Specific AI Agents</h3>
+        <p data-i18n="personal.dsa.body">Built 3 conversational agents for specialized domains — including a diabetes research assistant and business-specific chat agents. Explored different retrieval strategies: one using BM25 keyword search, another using RAG-based vector retrieval. Implemented a 3-layer memory management system (working memory, episodic memory, semantic memory) to ensure accurate responses with minimal token usage.</p>
         <div class="project-stack small">
           <span>Python</span><span>BM25</span><span>RAG</span><span>Vector DB</span><span>Memory Management</span>
         </div>
@@ -259,12 +264,12 @@
   <footer>
     <div class="footer-content">
       <p class="footer-name">AB Bhagat</p>
-      <p class="footer-tagline">Product Leader · AI Builder</p>
+      <p class="footer-tagline" data-i18n="footer.tagline">Product Leader · AI Builder</p>
       <div class="footer-links">
-        <a href="https://github.com/ybhagaab" target="_blank" rel="noopener">GitHub (work)</a>
-        <a href="https://github.com/indianpineappl" target="_blank" rel="noopener">GitHub (personal)</a>
+        <a href="https://github.com/ybhagaab" target="_blank" rel="noopener" data-i18n="footer.gh_work">GitHub (work)</a>
+        <a href="https://github.com/indianpineappl" target="_blank" rel="noopener" data-i18n="footer.gh_personal">GitHub (personal)</a>
       </div>
-      <p class="footer-note">Built with Claude & Kiro</p>
+      <p class="footer-note" data-i18n="footer.note">Built with Claude & Kiro</p>
     </div>
   </footer>
 
