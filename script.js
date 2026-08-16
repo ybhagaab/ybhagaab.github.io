@@ -36,7 +36,7 @@ const translations = {
 
     'projects.kicker': '精选系统',
     'projects.title': 'Agent 不应只会回答。<br><em>它应该理解工作。</em>',
-    'projects.lede': '四套应用型生成式 AI 系统，覆盖企业分析、内容决策、内容发现与多语言媒体。',
+    'projects.lede': '五套应用型 AI 系统，覆盖企业分析、个人工作上下文、内容决策、内容发现与多语言媒体。',
 
     'fatafat.status': '早期体验 · QuickSuite',
     'fatafat.domain': '企业分析 Agent · Amazon AMXP',
@@ -50,7 +50,7 @@ const translations = {
     'fatafat.flow.5': '解释',
     'fatafat.cta': '查看早期体验介绍 <span aria-hidden="true">↗</span>',
 
-    'screening.status': '提案系统 · 2026',
+    'screening.status': '开发中 · 2026',
     'screening.domain': '制作前决策智能',
     'screening.lede': '在绿灯决策前，让故事梗概、剧本或预告片接受基于真实行为的受众画像“试映”。',
     'screening.body': '系统围绕五类由真实观看行为形成的受众画像设计，并以约 400 部已上线节目作为校准记录。LLM 编排故事理解、受众反应预测、片库契合度与可解释的分集结论，而最终决策仍由内容团队做出。',
@@ -59,7 +59,6 @@ const translations = {
     'screening.flow.2': '故事信号',
     'screening.flow.3': '受众小组',
     'screening.flow.4': '报告',
-    'screening.cta': '阅读概念说明 <span aria-hidden="true">↗</span>',
 
     'mood.status': '可运行原型 · 研究中',
     'mood.domain': 'LLM 原生内容发现',
@@ -137,13 +136,16 @@ const translations = {
     'practice.3': '让限制条件与标题结果同时出现。',
     'practice.4': '让每次上线结果回流到校准体系。',
 
-    'explore.kicker': '更多作品',
-    'explore.title': '其他领域的 Agent，以及 Agent 之外的产品。',
-    'botboy.body': '一套本地优先的个人 Agent，连接由用户授权的活动来源，将信息组织成具备领域语义的知识，并围绕用户的工作上下文调整仪表盘。',
-    'link.github': '在 GitHub 查看 <span aria-hidden="true">↗</span>',
-    'cdss.body': '一套基于诊疗指南的糖尿病对话式决策支持原型，围绕印度公共医疗问诊的现实约束设计，目前正接受临床医生评估。',
-    'cdss.cta': '打开原型 <span aria-hidden="true">↗</span>',
-    'neew.body': '一款基于 GeckoView、隐私优先的 Android TV 浏览器，支持 DPAD 导航、内容拦截与画中画，不含追踪或遥测。',
+    'botboy.status': '持续开发 · 本地优先',
+    'botboy.domain': '个人工作上下文 Agent',
+    'botboy.lede': '一套本地优先的 Agent，把日常工作中分散的数字足迹转化为持续演化、可查询的项目上下文。',
+    'botboy.body': 'BotBoy 将用户授权的浏览器、桌面应用、剪贴板、Slack 与文件系统活动写入无损本地存储。它在本地完成文档解析与 OCR，再由 Librarian、Brain Updater 和 Reconciler 三类批处理 LLM 角色维护持续演化的 Markdown“项目大脑”。对话 Agent 基于这些上下文工作，而由 Agent 控制的仪表盘可根据用户的数据和需求调整界面。',
+    'botboy.flow.aria': '采集、保存、理解、协调、协助',
+    'botboy.flow.1': '采集',
+    'botboy.flow.2': '保存',
+    'botboy.flow.3': '理解',
+    'botboy.flow.4': '协调',
+    'botboy.flow.5': '协助',
 
     'about.kicker': '关于',
     'about.title': '一位真正<em>动手构建</em>的<br>产品负责人。',
@@ -174,14 +176,11 @@ const INLINE_HTML_KEYS = new Set([
   'hero.cta.projects',
   'hero.cta.paper',
   'fatafat.cta',
-  'screening.cta',
   'mood.cta',
   'dub.cta',
   'local.cta.github',
   'local.cta.registry',
-  'paper.cta',
-  'link.github',
-  'cdss.cta'
+  'paper.cta'
 ]);
 
 function captureBaseContent() {
