@@ -3,288 +3,418 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="page.title">AB Bhagat — Builder</title>
+  <title>AB Bhagat — AI Agent Systems & Applied GenAI</title>
+  <meta name="description" content="AB Bhagat builds enterprise AI agents, context systems, and applied GenAI products at Amazon AMXP, with published research on reliable agent architecture.">
+  <meta name="theme-color" content="#080b10">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://ybhagaab.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ybhagaab.github.io/">
+  <meta property="og:title" content="AB Bhagat — AI Agent Systems & Applied GenAI">
+  <meta property="og:description" content="Enterprise AI agents, context engineering, and applied GenAI research.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AB Bhagat — AI Agent Systems & Applied GenAI">
+  <meta name="twitter:description" content="Enterprise AI agents, context engineering, and applied GenAI research.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&family=Noto+Serif+SC:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Abhilash Bhagat",
+      "alternateName": "AB Bhagat",
+      "url": "https://ybhagaab.github.io/",
+      "jobTitle": "Product Leader and AI Builder",
+      "worksFor": { "@type": "Organization", "name": "Amazon" },
+      "sameAs": [
+        "https://github.com/ybhagaab",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7260978"
+      ]
+    }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to content</a>
 
-  <!-- Nav -->
-  <nav>
-    <span class="nav-name">AB Bhagat</span>
-    <div class="nav-links">
-      <a href="#work" data-i18n="nav.work">Work</a>
-      <a href="#approach" data-i18n="nav.approach">Approach</a>
-      <a href="#personal" data-i18n="nav.personal">Side Projects</a>
-      <a href="https://github.com/ybhagaab" target="_blank" rel="noopener" data-i18n="nav.github">GitHub</a>
-      <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language" data-i18n-aria="toggle.aria">
-        <span class="lang-opt" data-lang="en">EN</span>
-        <span class="lang-sep">·</span>
-        <span class="lang-opt" data-lang="zh">中</span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Hero -->
-  <section class="hero">
-    <div class="hero-label" data-i18n="hero.label">Product Leader · AI Builder</div>
-    <h1 data-i18n-html="hero.title">I find the friction.<br>Then I build the tool<br>that <em>removes</em> it.</h1>
-    <p class="hero-sub" data-i18n="hero.sub">Seven AI products shipped in 12 months — from natural language analytics to voice-cloning dubbing pipelines. Each one started with a real problem I watched people struggle with, and ended with working software they use every day.</p>
-    <div class="hero-stats">
-      <div class="stat">
-        <span class="stat-num">7</span>
-        <span class="stat-label" data-i18n="hero.stat1">Products shipped</span>
+  <header class="site-header" id="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation" data-i18n-aria="a11y.nav">
+      <a class="nav-name" href="#top" aria-label="AB Bhagat, home">
+        <span>AB Bhagat</span>
+        <small>AI systems</small>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="#projects" data-nav-target="projects" data-i18n="nav.projects">Projects</a>
+        <a class="nav-link" href="#research" data-nav-target="research" data-i18n="nav.research">Research</a>
+        <a class="nav-link" href="#about" data-nav-target="about" data-i18n="nav.about">About</a>
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch language" data-i18n-aria="toggle.aria">
+          <span class="lang-opt" data-lang="en">EN</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang="zh">中</span>
+        </button>
       </div>
-      <div class="stat">
-        <span class="stat-num">12+</span>
-        <span class="stat-label" data-i18n="hero.stat2">AI models used</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num">200+</span>
-        <span class="stat-label" data-i18n="hero.stat3">Users enabled</span>
-      </div>
-    </div>
-  </section>
+    </nav>
+  </header>
 
-  <!-- Philosophy -->
-  <section class="philosophy">
-    <div class="phil-item">
-      <span class="phil-num">01</span>
-      <h3 data-i18n="phil.01.title">See the problem clearly</h3>
-      <p data-i18n="phil.01.body">Spend time with the people who feel the pain. Understand what they actually do, not what the dashboard says they do.</p>
-    </div>
-    <div class="phil-item">
-      <span class="phil-num">02</span>
-      <h3 data-i18n="phil.02.title">Build the smallest thing that works</h3>
-      <p data-i18n="phil.02.body">Ship a working tool, not a deck. If the first version takes more than two weeks, the scope is wrong.</p>
-    </div>
-    <div class="phil-item">
-      <span class="phil-num">03</span>
-      <h3 data-i18n="phil.03.title">Let usage tell you what's next</h3>
-      <p data-i18n="phil.03.body">Watch how people actually use it. The second version should fix what the first version revealed.</p>
-    </div>
-  </section>
-
-  <!-- Work -->
-  <section class="work" id="work">
-    <h2 class="section-title" data-i18n="work.title">Work</h2>
-    <p class="section-sub" data-i18n="work.sub">AI tools built at Amazon for real teams with real problems.</p>
-
-    <!-- Project 1: Analytics Agent -->
-    <article class="project">
-      <div class="project-meta">
-        <span class="project-status live" data-i18n="status.live">Live</span>
-        <span class="project-year">2025–26</span>
-      </div>
-      <h3 class="project-title" data-i18n="p1.title">Natural Language Analytics Agent</h3>
-      <p class="project-problem" data-i18n="p1.problem">Marketing, content, and product teams needed data from a warehouse with 90+ column tables — but none of them knew SQL. They'd wait days for an analyst to run a query.</p>
-      <p class="project-solution" data-i18n="p1.solution">Built a chat agent that understands the full data schema — tables, columns, metrics, query patterns. Teams describe what they need in plain English, and the agent writes optimized SQL, executes it against the data warehouse, and returns formatted results. It can email the analysis, save it, or download it — all from the chat.</p>
-      <div class="project-outcome">
-        <div class="outcome-item">
-          <span class="outcome-num">200+</span>
-          <span class="outcome-label" data-i18n="p1.out1">non-technical users enabled</span>
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="hero-grid page-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Product leader · Enterprise AI systems · Amazon AMXP</p>
+          <h1 data-i18n-html="hero.title">I build AI agents that <em>know the business</em> and finish the work.</h1>
+          <p class="hero-lede" data-i18n="hero.lede">I design and ship enterprise agents, context infrastructure, and applied GenAI systems—then test the underlying ideas through research.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects" data-i18n="hero.cta.projects">Explore the systems <span aria-hidden="true">↘</span></a>
+            <a class="button button-ghost" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7260978" target="_blank" rel="noopener" data-i18n="hero.cta.paper">Read the published paper <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-practice" aria-label="Areas of practice" data-i18n-aria="hero.practice.aria">
+            <div>
+              <span class="practice-index">01</span>
+              <strong data-i18n="hero.practice.1.title">Agent architecture</strong>
+              <small data-i18n="hero.practice.1.body">From role and boundaries to verified execution</small>
+            </div>
+            <div>
+              <span class="practice-index">02</span>
+              <strong data-i18n="hero.practice.2.title">Context engineering</strong>
+              <small data-i18n="hero.practice.2.body">Business knowledge packaged for reliable reuse</small>
+            </div>
+            <div>
+              <span class="practice-index">03</span>
+              <strong data-i18n="hero.practice.3.title">Applied research</strong>
+              <small data-i18n="hero.practice.3.body">Representations, retrieval, and measurable evidence</small>
+            </div>
+          </div>
         </div>
-        <div class="outcome-item">
-          <span class="outcome-num" data-i18n="p1.out2num">Days → Seconds</span>
-          <span class="outcome-label" data-i18n="p1.out2">time to insight</span>
+
+        <div class="system-map reveal" aria-label="The four pillars of a reliable AI agent" data-i18n-aria="map.aria">
+          <div class="map-grid" aria-hidden="true"></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="map-core">
+            <span>AI AGENT</span>
+            <strong data-i18n-html="map.core">Reliable<br>work</strong>
+          </div>
+          <div class="map-node node-identity">
+            <small>01</small>
+            <span data-i18n="map.identity">Identity</span>
+          </div>
+          <div class="map-node node-knowledge">
+            <small>02</small>
+            <span data-i18n="map.knowledge">Knowledge</span>
+          </div>
+          <div class="map-node node-capabilities">
+            <small>03</small>
+            <span data-i18n="map.capabilities">Capabilities</span>
+          </div>
+          <div class="map-node node-execution">
+            <small>04</small>
+            <span data-i18n="map.execution">Execution</span>
+          </div>
+          <p class="map-caption" data-i18n="map.caption">Architecture before implementation.</p>
         </div>
       </div>
-      <div class="project-stack">
-        <span>Claude</span><span>MCP Protocol</span><span>Redshift</span><span>OAuth2</span><span>Schema Presets</span>
-      </div>
-    </article>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </section>
 
-    <!-- Project 2: Audience Simulation Engine -->
-    <article class="project">
-      <div class="project-meta">
-        <span class="project-status building" data-i18n="status.in_progress">In Progress</span>
-        <span class="project-year">2026</span>
-      </div>
-      <h3 class="project-title" data-i18n="p2.title">Audience Simulation Engine</h3>
-      <p class="project-problem" data-i18n="p2.problem">Content acquisition teams buy shows based on gut feel and post-launch analysis. By the time you know a show underperformed with its target audience, the money is already spent.</p>
-      <p class="project-solution" data-i18n="p2.solution">Built a system that constructs data-backed synthetic personas from streaming behavioral data — merging viewing patterns, demographics, and consumer interest signals. K-Means clustering across 5 behavioral dimensions produces validated personas with content identity profiles and commercial value scores. The engine evaluates who a show is for before it's bought.</p>
-      <div class="project-outcome">
-        <div class="outcome-item">
-          <span class="outcome-num">5</span>
-          <span class="outcome-label" data-i18n="p2.out1">behavioral dimensions clustered</span>
-        </div>
-        <div class="outcome-item">
-          <span class="outcome-num" data-i18n="p2.out2num">Pre-launch</span>
-          <span class="outcome-label" data-i18n="p2.out2">audience-fit prediction</span>
-        </div>
-      </div>
-      <div class="project-stack">
-        <span>Python</span><span>scikit-learn</span><span>Redshift</span><span>K-Means</span><span>Hierarchical Clustering</span>
-      </div>
-      <a href="https://github.com/ybhagaab/Audience-Simulation-Engine" target="_blank" rel="noopener" class="project-link" data-i18n="link.github">View on GitHub →</a>
-    </article>
-
-    <!-- Project 3: BotBoy -->
-    <article class="project">
-      <div class="project-meta">
-        <span class="project-status live" data-i18n="status.live">Live</span>
-        <span class="project-year">2026</span>
-      </div>
-      <h3 class="project-title" data-i18n="p3.title">BotBoy — Personalized AI Productivity Assistant</h3>
-      <p class="project-problem" data-i18n="p3.problem">Knowledge workers context-switch dozens of times a day across browser, Slack, code editors, and email. At the end of the week, they can't reconstruct what they actually worked on or where their time went. Generic productivity tools don't fit because everyone's work looks different.</p>
-      <p class="project-solution" data-i18n="p3.solution">Built a local AI assistant that personalizes everything to the individual user. It silently captures activity from Chrome (via CDP), desktop apps (AppleScript), clipboard, and Slack (Socket Mode), then classifies items into knowledge nodes using embeddings + LLM — tuned to each user's domain and vocabulary. The personalization goes all the way to the interface itself: the chat agent has full authority to modify its own dashboard UI, reading the frontend code, understanding context, and reshaping the layout around what each user actually cares about.</p>
-      <div class="project-outcome">
-        <div class="outcome-item">
-          <span class="outcome-num">4</span>
-          <span class="outcome-label" data-i18n="p3.out1">capture sources personalized per user (browser, apps, clipboard, Slack)</span>
-        </div>
-        <div class="outcome-item">
-          <span class="outcome-num" data-i18n="p3.out2num">Self-evolving</span>
-          <span class="outcome-label" data-i18n="p3.out2">UI shaped by the agent for each user</span>
-        </div>
-      </div>
-      <div class="project-stack">
-        <span>TypeScript</span><span>Qwen 35B</span><span>vLLM</span><span>SQLite</span><span>Chrome CDP</span><span>ECS (4×A10G)</span>
-      </div>
-      <a href="https://github.com/ybhagaab/botboy2" target="_blank" rel="noopener" class="project-link" data-i18n="link.github">View on GitHub →</a>
-    </article>
-
-    <!-- Project 4: SQL Client MCP Online -->
-    <article class="project">
-      <div class="project-meta">
-        <span class="project-status live" data-i18n="status.live">Live</span>
-        <span class="project-year">2025–26</span>
-      </div>
-      <h3 class="project-title" data-i18n="p4.title">SQL Client MCP — Cloud Infrastructure</h3>
-      <p class="project-problem" data-i18n="p4.problem">AI chat agents are great at conversation but can't access real business data. There was no secure, production-grade bridge between AI assistants and data warehouses.</p>
-      <p class="project-solution" data-i18n="p4.solution">Built an online MCP (Model Context Protocol) server on AWS Lambda that implements the full Streamable HTTP spec — session management, tool discovery, and execution. AI agents send natural language, the server executes SQL against the data warehouse, and returns formatted results. Includes OAuth2 auth, SQL injection protection, schema context presets from S3, and X-Ray tracing.</p>
-      <div class="project-stack">
-        <span>AWS Lambda</span><span>API Gateway</span><span>MCP Protocol</span><span>Redshift</span><span>CDK</span><span>X-Ray</span>
-      </div>
-    </article>
-
-    <!-- Project 5: SQL Client MCP Local -->
-    <article class="project">
-      <div class="project-meta">
-        <span class="project-status shipped" data-i18n="status.published">Published</span>
-        <span class="project-year">2025</span>
-      </div>
-      <h3 class="project-title" data-i18n="p5.title">SQL Client MCP — Developer Tool</h3>
-      <p class="project-problem" data-i18n="p5.problem">Developers using AI coding assistants (Kiro, Claude Desktop) couldn't connect them to their team's databases. Every query required manual copy-paste between the AI and a SQL client.</p>
-      <p class="project-solution" data-i18n="p5.solution">Built a local MCP server that runs on your machine and connects AI assistants directly to PostgreSQL and Redshift. Supports 3 auth methods (direct, IAM, Secrets Manager), SSH tunnels, and team schema presets — markdown files that teach the AI your domain's tables, filters, and query patterns before it writes SQL.</p>
-      <div class="project-stack">
-        <span>Node.js</span><span>MCP SDK</span><span>PostgreSQL</span><span>Redshift</span><span>IAM</span><span>npm</span>
-      </div>
-      <a href="https://github.com/ybhagaab/sql-context-mcp" target="_blank" rel="noopener" class="project-link" data-i18n="link.github">View on GitHub →</a>
-    </article>
-
-    <!-- Project 6: DubGround -->
-    <article class="project">
-      <div class="project-meta">
-        <span class="project-status building" data-i18n="status.in_development">In Development</span>
-        <span class="project-year">2026</span>
-      </div>
-      <h3 class="project-title" data-i18n="p6.title">DubGround — AI Video Dubbing</h3>
-      <p class="project-problem" data-i18n="p6.problem">Dubbing a video into another language requires expensive voice actors and manual audio engineering per language. A 10-minute video can take days and thousands of dollars to dub.</p>
-      <p class="project-solution" data-i18n="p6.solution">Built an end-to-end pipeline: upload a video → detect speakers (pyannote) → transcribe (Omnilingual 7B) → contextual translation (Qwen 3.5 4B with overlapping-window batching) → clone each speaker's voice (Qwen3-TTS) → generate dubbed audio. Each speaker's vocal identity is preserved across languages. Alternative SeamlessM4T speech-to-speech path skips the pipeline entirely. TTS uses lazy-loaded models with LRU eviction on a single T4 GPU.</p>
-      <div class="project-outcome">
-        <div class="outcome-item">
-          <span class="outcome-num">6</span>
-          <span class="outcome-label" data-i18n="p6.out1">AI models in the pipeline</span>
-        </div>
-        <div class="outcome-item">
-          <span class="outcome-num" data-i18n="p6.out2num">Minutes</span>
-          <span class="outcome-label" data-i18n="p6.out2">not days, per video</span>
-        </div>
-      </div>
-      <div class="project-stack">
-        <span>React</span><span>FastAPI</span><span>pyannote</span><span>Qwen TTS</span><span>SeamlessM4T</span><span>ECS GPU</span>
-      </div>
-    </article>
-  </section>
-
-  <!-- PM Evolution -->
-  <section class="approach" id="approach">
-    <h2 class="section-title" data-i18n="approach.title">Reinventing Product Management</h2>
-    <p class="section-sub" data-i18n="approach.sub">What if a PM could go from idea to working demo in hours, not sprints?</p>
-
-    <div class="approach-grid">
-      <div class="approach-card">
-        <span class="approach-num">01</span>
-        <h3 data-i18n="approach.01.title">Requirements from Code + Data</h3>
-        <p data-i18n="approach.01.body">Instead of writing requirements from scratch, the AI analyzes the existing codebase and real usage data to generate structured requirement documents — with acceptance criteria, edge cases, and technical constraints already filled in.</p>
-      </div>
-      <div class="approach-card">
-        <span class="approach-num">02</span>
-        <h3 data-i18n="approach.02.title">Automated Design & Task Breakdown</h3>
-        <p data-i18n="approach.02.body">Requirements flow into design documents and implementation task lists. Each task is scoped, ordered by dependency, and ready for execution — no sprint planning meeting needed.</p>
-      </div>
-      <div class="approach-card">
-        <span class="approach-num">03</span>
-        <h3 data-i18n="approach.03.title">Working Demo from Spec</h3>
-        <p data-i18n="approach.03.body">The AI executes each task against the actual codebase — writing production code, not prototypes. The PM reviews each step, and at the end has a working feature branch ready for engineering review.</p>
-      </div>
-      <div class="approach-card">
-        <span class="approach-num">04</span>
-        <h3 data-i18n="approach.04.title">Data Analysis on Demand</h3>
-        <p data-i18n="approach.04.body">Need to validate an assumption? The analytics agent pulls real data mid-workflow. Need a benchmark for the PRD? It queries the warehouse and fills in the numbers. Data isn't a separate step — it's embedded in the process.</p>
+    <div class="signal-strip" aria-label="Focus areas" data-i18n-aria="signal.aria">
+      <div class="signal-track">
+        <span>Enterprise agents</span><i></i>
+        <span>Context systems</span><i></i>
+        <span>LLM retrieval</span><i></i>
+        <span>Decision intelligence</span><i></i>
+        <span>Multimodal pipelines</span><i></i>
+        <span>Evaluation design</span><i></i>
       </div>
     </div>
 
-    <div class="approach-proof">
-      <p data-i18n-html="approach.proof">Applied this workflow to ship <strong>9 feature specs</strong> for a production Android app — from account recovery flows to subscription metrics. Each spec went from requirement document to working code with tests.</p>
-    </div>
-  </section>
+    <section class="section projects-section" id="projects" data-nav-section="projects">
+      <div class="page-shell">
+        <header class="section-header reveal">
+          <p class="section-kicker" data-i18n="projects.kicker">Selected systems</p>
+          <h2 data-i18n-html="projects.title">Agents should do more than answer.<br><em>They should understand the work.</em></h2>
+          <p data-i18n="projects.lede">Four applied GenAI systems spanning enterprise analytics, content decisions, discovery, and multilingual media.</p>
+        </header>
 
-  <!-- Personal Projects -->
-  <section class="personal" id="personal">
-    <h2 class="section-title" data-i18n="personal.title">Side Projects</h2>
-    <p class="section-sub" data-i18n="personal.sub">Things I build because I want them to exist.</p>
+        <div class="project-grid">
+          <article class="project-card tone-mint reveal">
+            <div class="card-topline">
+              <span class="card-number">01</span>
+              <span class="status"><i></i><span data-i18n="fatafat.status">Early access · QuickSuite</span></span>
+            </div>
+            <p class="card-domain" data-i18n="fatafat.domain">Enterprise analytics agent · Amazon AMXP</p>
+            <h3>Fatafat Analytics Agent</h3>
+            <p class="card-lede" data-i18n="fatafat.lede">A domain-aware QuickSuite agent that turns natural-language business questions into governed Redshift analysis.</p>
+            <p class="card-body" data-i18n="fatafat.body">The agent does more than generate SQL. Before planning an analysis, it loads versioned presets containing the product model, schemas, mandatory filters, metric definitions, and proven query patterns. It can run multi-step work and package reviewed results for email, downloads, or QuickSuite Spaces.</p>
+            <div class="flow-line" aria-label="Ask, load context, plan, query, explain" data-i18n-aria="fatafat.flow.aria">
+              <span data-i18n="fatafat.flow.1">Ask</span><b>→</b>
+              <span data-i18n="fatafat.flow.2">Load context</span><b>→</b>
+              <span data-i18n="fatafat.flow.3">Plan</span><b>→</b>
+              <span data-i18n="fatafat.flow.4">Query</span><b>→</b>
+              <span data-i18n="fatafat.flow.5">Explain</span>
+            </div>
+            <div class="tag-list">
+              <span>QuickSuite</span><span>MCP</span><span>Redshift</span><span>Context presets</span>
+            </div>
+            <a class="text-link" href="https://d3eijncil08ojn.cloudfront.net/" target="_blank" rel="noopener" data-i18n="fatafat.cta">View early-access overview <span aria-hidden="true">↗</span></a>
+          </article>
 
-    <div class="personal-grid">
-      <article class="personal-card featured">
-        <div class="featured-meta">
-          <span class="project-status study" data-i18n="status.clinical_eval">Clinical Evaluation</span>
-          <span class="project-year">2025–26</span>
-        </div>
-        <h3 data-i18n="personal.cdss.title">Diabetes CDSS Agent</h3>
-        <p class="featured-lede" data-i18n="personal.cdss.lede">A clinical decision support agent for diabetes care, currently being evaluated by physicians at government medical colleges and hospitals in India — with a formal medical study underway.</p>
-        <p data-i18n="personal.cdss.body">A conversational CDSS (Clinical Decision Support System) that helps clinicians reason through diabetes cases — diagnosis pathways, medication decisions, and lifestyle guidance — grounded in established guidelines. Designed for the Indian public-health context: limited-time consultations, mixed literacy among patients, and the realities of generic-drug availability. Doctors are now using it in real clinic flows as part of a pre-study evaluation phase.</p>
-        <div class="project-stack small">
-          <span>Python</span><span>RAG</span><span>Clinical Guidelines</span><span>Memory Management</span><span>Vercel</span>
-        </div>
-        <div class="project-link-group">
-          <a href="https://frontend-umber-seven-81.vercel.app/" target="_blank" rel="noopener" class="project-link" data-i18n="link.live_demo">Try the live agent →</a>
-        </div>
-      </article>
-      <div class="personal-card">
-        <h3>NeewBrowser</h3>
-        <p data-i18n="personal.neew.body">A privacy-first Android TV browser built on GeckoView and published on Google Play. No tracking, no telemetry, built-in uBlock Origin, smart User-Agent for PiP, and a full Leanback experience with DPAD cursor navigation. 43 releases shipped.</p>
-        <div class="project-stack small">
-          <span>Java</span><span>GeckoView</span><span>WebExtensions</span><span>Android TV</span>
-        </div>
-        <div class="project-link-group">
-          <a href="https://play.google.com/store/apps/details?id=com.neew.browser" target="_blank" rel="noopener" class="project-link" data-i18n="link.gp">Google Play →</a>
-          <a href="https://github.com/indianpineappl/neewbrowser" target="_blank" rel="noopener" class="project-link" data-i18n="link.gh">GitHub →</a>
+          <article class="project-card tone-coral reveal">
+            <div class="card-topline">
+              <span class="card-number">02</span>
+              <span class="status status-proposed"><i></i><span data-i18n="screening.status">Proposed system · 2026</span></span>
+            </div>
+            <p class="card-domain" data-i18n="screening.domain">Pre-production decision intelligence</p>
+            <h3>The Screening Room</h3>
+            <p class="card-lede" data-i18n="screening.lede">A way to screen a logline, script, or trailer against behavior-grounded audience personas before a greenlight decision.</p>
+            <p class="card-body" data-i18n="screening.body">Designed around five audience personas derived from real streaming behavior and a calibration record of roughly 400 launched shows. An LLM orchestrates story understanding, predicted audience response, catalog fit, and explainable episode-level findings—while the content team keeps the decision.</p>
+            <div class="flow-line" aria-label="Story, story signals, audience panel, screening report" data-i18n-aria="screening.flow.aria">
+              <span data-i18n="screening.flow.1">Story</span><b>→</b>
+              <span data-i18n="screening.flow.2">Story signals</span><b>→</b>
+              <span data-i18n="screening.flow.3">Audience panel</span><b>→</b>
+              <span data-i18n="screening.flow.4">Report</span>
+            </div>
+            <div class="tag-list">
+              <span>LLM orchestration</span><span>Behavioral personas</span><span>Calibrated prediction</span>
+            </div>
+            <a class="text-link" href="https://d3eijncil08ojn.cloudfront.net/reports/screening-room-2026-07/screening_room_overview.html" target="_blank" rel="noopener" data-i18n="screening.cta">Read the concept overview <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card tone-violet reveal">
+            <div class="card-topline">
+              <span class="card-number">03</span>
+              <span class="status status-research"><i></i><span data-i18n="mood.status">Working prototype · Research</span></span>
+            </div>
+            <p class="card-domain" data-i18n="mood.domain">LLM-native content discovery</p>
+            <h3>Mood Match</h3>
+            <p class="card-lede" data-i18n="mood.lede">A content-discovery framework that retrieves by how a title feels to watch—not only by genre, cast, or plot.</p>
+            <p class="card-body" data-i18n="mood.body">I developed a ten-dimension narrative taxonomy with roughly 40 structured fields and a salience mechanism, then built a hybrid retrieval stack that fuses pooled dense retrieval with per-token late interaction before LLM reranking.</p>
+            <div class="metric-row">
+              <div>
+                <strong>74.1 <span>→</span> 83.3%</strong>
+                <small data-i18n="mood.metric">recall@350 in an initial 12-query benchmark</small>
+              </div>
+              <p data-i18n="mood.metric.note">+9.2 percentage points / +12.4% relative. Early, directional result.</p>
+            </div>
+            <div class="tag-list">
+              <span>Narrative taxonomy</span><span>Dense retrieval</span><span>Late interaction</span><span>LLM reranking</span>
+            </div>
+            <a class="text-link" href="https://df3waat93ua6o.cloudfront.net/" target="_blank" rel="noopener" data-i18n="mood.cta">Try Mood Match <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="project-card tone-blue reveal">
+            <div class="card-topline">
+              <span class="card-number">04</span>
+              <span class="status status-building"><i></i><span data-i18n="dub.status">Live prototype · Active build</span></span>
+            </div>
+            <p class="card-domain" data-i18n="dub.domain">Multimodal video localization</p>
+            <h3>DubGround</h3>
+            <p class="card-lede" data-i18n="dub.lede">An end-to-end video dubbing platform designed to preserve speaker identity across languages.</p>
+            <p class="card-body" data-i18n="dub.body">The primary workflow combines speaker diarization, selectable ASR, contextual LLM translation, reference-clip extraction, and speaker-aware voice cloning. A second speech-to-speech workflow enables model comparison, while GPU services use lazy loading and LRU eviction for constrained serving.</p>
+            <div class="flow-line" aria-label="Video, diarization, ASR, contextual translation, voice cloning" data-i18n-aria="dub.flow.aria">
+              <span data-i18n="dub.flow.1">Video</span><b>→</b>
+              <span data-i18n="dub.flow.2">Diarize</span><b>→</b>
+              <span>ASR</span><b>→</b>
+              <span data-i18n="dub.flow.4">Translate</span><b>→</b>
+              <span data-i18n="dub.flow.5">Clone voice</span>
+            </div>
+            <div class="tag-list">
+              <span>Omnilingual</span><span>Qwen ASR / TTS</span><span>SeamlessM4T</span><span>AWS ECS GPU</span>
+            </div>
+            <a class="text-link" href="https://d15ny0xmu7ygib.cloudfront.net/" target="_blank" rel="noopener" data-i18n="dub.cta">Open the live prototype <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
       </div>
-      <div class="personal-card">
-        <h3 data-i18n="personal.dsa.title">Domain-Specific AI Agents</h3>
-        <p data-i18n="personal.dsa.body">Built additional conversational agents for specialized business domains. Explored different retrieval strategies — BM25 keyword search in one, RAG-based vector retrieval in another — and implemented a 3-layer memory system (working, episodic, semantic) to keep responses accurate while keeping token usage tight.</p>
-        <div class="project-stack small">
-          <span>Python</span><span>BM25</span><span>RAG</span><span>Vector DB</span><span>Memory Management</span>
+    </section>
+
+    <section class="context-section" data-nav-section="projects">
+      <div class="page-shell context-shell">
+        <div class="context-intro reveal">
+          <p class="section-kicker dark" data-i18n="context.kicker">The context layer</p>
+          <h2 data-i18n-html="context.title">Models have <em>goldfish memory.</em><br>Presets give them the business.</h2>
+          <p data-i18n="context.lede">A capable model still arrives without your schemas, metric definitions, operating rules, or hard-won query patterns. I built Context Presets as versioned, on-demand knowledge modules that an agent loads before it acts.</p>
+          <div class="context-principle">
+            <span data-i18n="context.principle.label">Design principle</span>
+            <p data-i18n="context.principle.body">Keep business knowledge outside the prompt, make it reusable across models, and load only what the current job needs.</p>
+          </div>
+        </div>
+
+        <div class="preset-diagram reveal" aria-label="Context preset flow" data-i18n-aria="context.diagram.aria">
+          <div class="diagram-card preset-card">
+            <small>CONTEXT PRESET</small>
+            <strong data-i18n="context.diagram.preset">Versioned operating knowledge</strong>
+            <ul>
+              <li data-i18n="context.diagram.item1">Product semantics</li>
+              <li data-i18n="context.diagram.item2">Schemas + metrics</li>
+              <li data-i18n="context.diagram.item3">Guardrails + methods</li>
+            </ul>
+          </div>
+          <div class="diagram-connector"><span>load on demand</span><b>→</b></div>
+          <div class="diagram-card agent-card">
+            <small>AI AGENT</small>
+            <strong data-i18n="context.diagram.agent">Grounded for this job</strong>
+            <div class="agent-pulse" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+
+        <div class="infrastructure-grid">
+          <article class="infrastructure-card reveal">
+            <div class="infra-meta">
+              <span>01 / HOSTED</span>
+              <span class="infra-state" data-i18n="online.status">Deployed · QuickSuite only</span>
+            </div>
+            <h3>Online SQL Context MCP</h3>
+            <p class="infra-lede" data-i18n="online.lede">The shared context and data layer behind the Fatafat Analytics Agent.</p>
+            <p data-i18n="online.body">A Streamable HTTP MCP service running on AWS Lambda and API Gateway. QuickSuite uses it for Federate-authenticated, read-only Redshift tools and S3-backed presets that encode Fatafat’s schemas, business rules, mandatory filters, and analysis methodology. Lambda is the infrastructure; QuickSuite is the product surface.</p>
+            <div class="infra-foot">
+              <span>AWS Lambda</span><span>QuickSuite</span><span>Federate OAuth</span><span>S3 presets</span>
+            </div>
+          </article>
+
+          <article class="infrastructure-card reveal">
+            <div class="infra-meta">
+              <span>02 / LOCAL</span>
+              <span class="infra-state" data-i18n="local.status">Published · Amazon package</span>
+            </div>
+            <h3>Local SQL Context Presets MCP</h3>
+            <p class="infra-lede" data-i18n="local.lede">The same memory pattern, packaged as a reusable framework for local AI assistants.</p>
+            <p data-i18n="local.body">Connects agents to PostgreSQL and Redshift, with direct, IAM, and Secrets Manager authentication plus Markdown or JSON presets loaded on demand. Published internally through NpmPrettyMuch and listed in the Amazon MCP Registry; public reference source is available on GitHub.</p>
+            <div class="infra-links">
+              <a href="https://github.com/ybhagaab/sql-context-mcp" target="_blank" rel="noopener" data-i18n="local.cta.github">Public GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://console.harmony.a2z.com/mcp-registry/server/sql-context-presets-mcp" target="_blank" rel="noopener" data-i18n="local.cta.registry">Amazon MCP Registry <span class="internal-label" data-i18n="local.internal">internal</span> <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
+    <section class="section research-section" id="research" data-nav-section="research">
+      <div class="page-shell">
+        <header class="section-header research-header reveal">
+          <p class="section-kicker" data-i18n="research.kicker">Research</p>
+          <h2 data-i18n-html="research.title">Build the system.<br><em>Interrogate the idea.</em></h2>
+          <p data-i18n="research.lede">I use research to turn implementation patterns into reusable principles—and evaluation to separate an interesting demo from a defensible result.</p>
+        </header>
+
+        <article class="paper-feature reveal">
+          <div class="paper-copy">
+            <div class="paper-meta">
+              <span data-i18n="paper.status">Published on SSRN</span>
+              <span>12 AUG 2026</span>
+            </div>
+            <p class="paper-overline" data-i18n="paper.overline">Technical paper · Agent architecture</p>
+            <h3>The Practical AI Agent Framework</h3>
+            <p class="paper-subtitle" data-i18n="paper.subtitle">An Architectural Framework and Design Principles for Building Reliable AI Agents</p>
+            <p class="paper-body" data-i18n="paper.body">The framework separates what an agent needs to reliably complete a user job from the models, protocols, SDKs, retrieval methods, and memory designs used to implement it. It defines four pillars, seven design principles, and a job-first design methodology.</p>
+            <a class="button button-paper" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7260978" target="_blank" rel="noopener" data-i18n="paper.cta">Read the paper on SSRN <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="pillar-stack" aria-label="Four pillars in the Practical AI Agent Framework" data-i18n-aria="paper.pillars.aria">
+            <div><span>01</span><strong data-i18n="pillar.identity">Identity</strong><small data-i18n="pillar.identity.body">Role, responsibility, boundaries</small></div>
+            <div><span>02</span><strong data-i18n="pillar.knowledge">Knowledge</strong><small data-i18n="pillar.knowledge.body">Operating, retrieved, runtime</small></div>
+            <div><span>03</span><strong data-i18n="pillar.capabilities">Capabilities</strong><small data-i18n="pillar.capabilities.body">Observe and change the environment</small></div>
+            <div><span>04</span><strong data-i18n="pillar.execution">Execution</strong><small data-i18n="pillar.execution.body">Plan, act, verify, recover</small></div>
+          </div>
+        </article>
+
+        <div class="research-grid">
+          <article class="research-card research-card-large reveal">
+            <div class="research-card-meta">
+              <span data-i18n="moodresearch.status">Paper in progress</span>
+              <span>MOOD MATCH</span>
+            </div>
+            <h3 data-i18n="moodresearch.title">Can a representation capture what a title feels like to watch?</h3>
+            <p data-i18n="moodresearch.body">The research studies narrative profiles as an alternative to genre and synopsis, the role of salience and coverage constraints, and what information survives pooled versus per-token retrieval. Current results are promising; independent human validation remains the deciding open experiment.</p>
+            <div class="evidence-grid">
+              <div><strong>0.862</strong><span data-i18n="evidence.profiles">profile AUC</span></div>
+              <div><strong>0.592</strong><span data-i18n="evidence.metadata">genre + synopsis AUC</span></div>
+              <div><strong>0.833</strong><span data-i18n="evidence.recall">fused recall@350</span></div>
+            </div>
+            <p class="evidence-note" data-i18n="evidence.note">Early internal benchmarks with schema-derived labels; recall result uses 12 queries. Directional, not an end-user recommendation claim.</p>
+          </article>
+
+          <article class="research-card reveal">
+            <div class="research-card-meta">
+              <span data-i18n="practice.status">Research practice</span>
+              <span>METHOD</span>
+            </div>
+            <h3 data-i18n="practice.title">Evidence before adjectives.</h3>
+            <ul class="research-list">
+              <li><span>01</span><p data-i18n="practice.1">State what the benchmark actually measures.</p></li>
+              <li><span>02</span><p data-i18n="practice.2">Test representations, retrieval, and judges separately.</p></li>
+              <li><span>03</span><p data-i18n="practice.3">Publish limitations beside the headline result.</p></li>
+              <li><span>04</span><p data-i18n="practice.4">Feed every launch back into calibration.</p></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section explorations-section" data-nav-section="about">
+      <div class="page-shell">
+        <header class="section-header compact reveal">
+          <p class="section-kicker" data-i18n="explore.kicker">More builds</p>
+          <h2 data-i18n="explore.title">Agents in other domains. Products beyond agents.</h2>
+        </header>
+        <div class="exploration-grid">
+          <article class="exploration-card reveal">
+            <div class="exploration-index">A / 01</div>
+            <h3>BotBoy</h3>
+            <p data-i18n="botboy.body">A local-first personal agent that connects user-approved activity sources, organizes them into domain-aware knowledge, and adapts its dashboard around the user’s working context.</p>
+            <div class="tag-list small"><span>Local agent</span><span>Knowledge graph</span><span>Adaptive UI</span></div>
+            <a class="text-link" href="https://github.com/ybhagaab/botboy2" target="_blank" rel="noopener" data-i18n="link.github">View on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="exploration-card reveal">
+            <div class="exploration-index">A / 02</div>
+            <h3>Diabetes CDSS Agent</h3>
+            <p data-i18n="cdss.body">A guideline-grounded conversational decision-support prototype for diabetes care, designed around the constraints of Indian public-health consultations and currently under clinician evaluation.</p>
+            <div class="tag-list small"><span>Clinical RAG</span><span>Guideline grounding</span><span>Decision support</span></div>
+            <a class="text-link" href="https://frontend-umber-seven-81.vercel.app/" target="_blank" rel="noopener" data-i18n="cdss.cta">Open the prototype <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="exploration-card reveal">
+            <div class="exploration-index">A / 03</div>
+            <h3>NeewBrowser</h3>
+            <p data-i18n="neew.body">A privacy-first Android TV browser built on GeckoView, with DPAD navigation, content blocking, picture-in-picture handling, and no tracking or telemetry.</p>
+            <div class="tag-list small"><span>Android TV</span><span>GeckoView</span><span>Privacy</span></div>
+            <div class="inline-links">
+              <a class="text-link" href="https://github.com/indianpineappl/neewbrowser" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" data-nav-section="about">
+      <div class="page-shell about-grid">
+        <div class="about-heading reveal">
+          <p class="section-kicker" data-i18n="about.kicker">About</p>
+          <h2 data-i18n-html="about.title">A product leader<br>who <em>builds.</em></h2>
+        </div>
+        <div class="about-copy reveal">
+          <p class="about-lede" data-i18n="about.lede">I work at the boundary of product, data, engineering, and AI within Amazon’s AMXP organization.</p>
+          <p data-i18n="about.body1">My work starts with a user job and usually ends much deeper in the stack: inspecting schemas, designing context contracts, prototyping agent workflows, orchestrating model pipelines, and building the evaluation that tells us whether the idea holds up.</p>
+          <p data-i18n="about.body2">The consistent theme is reliable applied AI—systems that understand their domain, can use real capabilities, expose their reasoning, and remain accountable to the person making the decision.</p>
+          <blockquote data-i18n="about.quote">The model is a component. The product is the system around it.</blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <div class="footer-content">
-      <p class="footer-name">AB Bhagat</p>
-      <p class="footer-tagline" data-i18n="footer.tagline">Product Leader · AI Builder</p>
-      <div class="footer-links">
-        <a href="https://github.com/ybhagaab" target="_blank" rel="noopener" data-i18n="footer.gh_work">GitHub (work)</a>
-        <a href="https://github.com/indianpineappl" target="_blank" rel="noopener" data-i18n="footer.gh_personal">GitHub (personal)</a>
+    <div class="page-shell footer-grid">
+      <div>
+        <p class="footer-name">AB Bhagat</p>
+        <p class="footer-line" data-i18n="footer.line">Enterprise AI agents · Context systems · Applied GenAI research</p>
       </div>
-      <p class="footer-note" data-i18n="footer.note">Built with Claude & Kiro</p>
+      <div class="footer-links" aria-label="Profile links" data-i18n-aria="footer.links.aria">
+        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7260978" target="_blank" rel="noopener">SSRN</a>
+        <a href="https://github.com/ybhagaab" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/indianpineappl" target="_blank" rel="noopener" data-i18n="footer.personal">Personal builds</a>
+        <a href="https://code.amazon.com/users/ybhagaab/activity" target="_blank" rel="noopener">Amazon GitFarm</a>
+        <a href="https://phonetool.amazon.com/users/ybhagaab" target="_blank" rel="noopener" data-i18n="footer.amazon">ybhagaab @ Amazon</a>
+      </div>
+      <p class="footer-coda" data-i18n="footer.coda">Design the job. Build the system. Measure the result.</p>
     </div>
   </footer>
 
